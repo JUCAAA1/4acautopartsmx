@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="25 45 1105 370" role="img" aria-label="4Ac Autoparts">
+  <polygon fill="#101B30" points="33,230 125,55 315,55 405,230 315,405 125,405"/>
+  <polygon fill="none" stroke="#5C6B86" stroke-width="4" points="62,230 140,80 300,80 376,230 300,380 140,380"/>
+  <polygon fill="#FFFFFF" points="275,64 282,64 282,352 245,352 245,300 122,300 108,268"/>
+  <polygon fill="#101B30" points="245,135 245,268 150,268"/>
+  <polygon fill="#D93643" points="122,265 408,265 408,237 480,283 408,328 408,300 122,300"/>
+  <text x="553" y="248" textLength="565" lengthAdjust="spacingAndGlyphs" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="292" fill="#101B30">4AC</text>
+  <text x="556" y="338" textLength="506" lengthAdjust="spacing" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="46" fill="#233B5D">AUTOPARTS</text>
+</svg>
